@@ -1,9 +1,8 @@
 # NBL
-NBL (Nzzhxl Binary Language), is a custom made programming language.
-It Uses Binary Instead of Conventional Text-Based Syntax.
+NBL (Nzzhxl Binary Language), is a custom made programming language that uses binary-based syntax.
+NBL & NCL (Nzzhxl Coding Language) Are Two Syntactic Forms of the Same Programming Language.
 
 ## Language Syntax:
-**Command Order:** `Function | Arguments`
 - Binary-Based Syntax.
 - Blocks Consist of 3–8 Bits, Separated by Spaces.
 - Statements Can Be Separated by Lines or Semicolons.
