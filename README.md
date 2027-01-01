@@ -1,5 +1,5 @@
 # NBL
-NBL (Nzzhxl Binary Language), is a custom made programming language written in Python.
+NBL (Nzzhxl Binary Language), is a custom made programming language.
 It Uses Binary Instead of Conventional Text-Based Syntax.
 
 ## Language Syntax:
